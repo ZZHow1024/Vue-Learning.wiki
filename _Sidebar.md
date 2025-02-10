@@ -16,7 +16,7 @@
 
 [**Day7**](./Day07)
 
-[**Day8-Day10**](./Day8‐Day10)
+[**Day8-Day10**](./Day08‐Day10)
 
 [**Day11**](./Day11)
 
